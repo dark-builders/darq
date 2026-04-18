@@ -1,0 +1,39 @@
+[workspace]
+members = ["crates/darq-core", "crates/darq"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+repository = "https://github.com/dark-builders/darq"
+homepage = "https://darq.sh"
+authors = ["Doga Oztuzun <doga@oztuzun.co>"]
+description = "The dark software factory — autonomous issue → PR pipeline with persona-driven SAT and a learning loop."
+categories = ["development-tools", "command-line-utilities"]
+
+[workspace.dependencies]
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+serde_yml = "0.0"
+thiserror = "2.0"
+anyhow = "1.0"
+tokio = { version = "1.50", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+chrono = { version = "0.4", features = ["serde"] }
+rusqlite = { version = "0.39", features = ["bundled", "chrono"] }
+liquid = "0.26"
+uuid = { version = "1.23", features = ["v4"] }
+tempfile = "3.27"
+dirs = "6.0"
+config = "0.15"
+ratatui = { version = "0.30", features = ["crossterm", "macros"] }
+crossterm = { version = "0.29", features = ["event-stream"] }
+tokio-util = { version = "0.7", features = ["compat"] }
+futures = "0.3"
+async-trait = "0.1"
+ruvector-core = "2.1"
+agent-client-protocol = { version = "0.10.4", features = ["unstable_session_usage"] }
+libc = "0.2"
+ruvector-sona = "0.1.6"

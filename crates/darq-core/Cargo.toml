@@ -1,0 +1,36 @@
+[package]
+name = "darq-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+authors.workspace = true
+description = "darq-core — workflow engine, SAT, and learning store. Used by the darq CLI."
+keywords = ["agent", "workflow", "sat", "learning", "darq"]
+categories = ["development-tools"]
+readme = "../../README.md"
+
+[dependencies]
+serde = { workspace = true }
+serde_json = { workspace = true }
+serde_yml = { workspace = true }
+thiserror = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+chrono = { workspace = true }
+rusqlite = { workspace = true }
+liquid = { workspace = true }
+uuid = { workspace = true }
+tempfile = { workspace = true }
+dirs = { workspace = true }
+config = { workspace = true }
+async-trait = { workspace = true }
+ruvector-core = { workspace = true }
+agent-client-protocol = { workspace = true }
+tokio-util = { workspace = true }
+futures = { workspace = true }
+ruvector-sona = { workspace = true }
+
+[features]
+onnx-embeddings = ["ruvector-core/onnx-embeddings"]

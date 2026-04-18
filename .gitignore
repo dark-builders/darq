@@ -1,0 +1,9 @@
+target/
+*.pid
+*.log
+*.core
+.env
+.env.*
+.darq/
+**/.DS_Store
+**/*.rs.bk
