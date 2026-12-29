@@ -1,7 +1,10 @@
 <h1 align="center">darq</h1>
 
+> **This is the first darq, released in April 2026. It isn't developed any more.**
+> What comes next: [darq.sh](https://darq.sh)
+
 <p align="center">
-  <strong>The dark software factory.</strong><br/>
+  <strong> ~The dark software factory.~ </strong><br/>
   Software that writes itself — and gets smarter without you in between.
 </p>
 
